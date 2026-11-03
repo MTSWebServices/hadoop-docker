@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.3
+
+Rebuild docker image.
+
 ## 1.7.2
 
 Update base Java docker image.
